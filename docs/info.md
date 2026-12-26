@@ -15,4 +15,6 @@ Combinational 4-bit binary-to-hexadecimal (0-F) decoder mapping `ui[3:0]` onto `
 
 Apply 4-bit values `0x0` through `0xF` on `ui[3:0]` and verify the matching segment pattern on `uo[6:0]`.
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+## External hardware
+
+None (uses the Tiny Tapeout demo board's built-in 7-segment display / DIP switches if testing on hardware).
